@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:
 import { join } from "node:path";
 
 const ENTRY =
-  "v1.2.0: Fixed the chair that became a wardrobe. It now holds one jacket, down from 14, and files a complaint if you add another.";
+  "v1.2.0: Fixed the chair that became a wardrobe. Jacket capacity cut from 14 to 1; extra jackets now file a formal complaint.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
